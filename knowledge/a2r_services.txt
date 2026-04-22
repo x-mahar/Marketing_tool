@@ -1,0 +1,64 @@
+A2R SOFTWARE SOLUTIONS - SERVICE CATALOG
+Website: https://www.a2rsoftwaresolution.com
+Location: Wilmington, DE 19801, USA | Noida, India
+Contact: hr@a2rsoftwaresolution.com | +1 (862) 621-9425
+
+CORE SERVICES:
+
+1. DATA PLATFORM ENGINEERING
+   - Custom Data Platform Design
+   - Data Governance & Security
+   - Cloud & On-Premises Solutions
+   - Real-Time Data Processing
+   - Customer Data Platform (CDP) Solutions
+   - 360-Degree Customer View
+   - Customer Segmentation & Personalization at Scale
+
+2. AI & MACHINE LEARNING
+   - AI Strategy & Consulting
+   - Machine Learning Model Development
+   - Natural Language Processing (NLP)
+   - Computer Vision
+   - Predictive & Behavioral Analytics
+   - AI Software Development (intelligent agents, chatbots)
+
+3. ADVANCED ANALYTICS
+   - Business Intelligence (BI) Solutions
+   - Data Visualization & Reporting
+   - Predictive Analytics
+   - Prescriptive & Descriptive Analytics
+   - Operational Analytics
+
+4. PROCESS AUTOMATION (RPA)
+   - Automated Workflows
+   - Intelligent Process Automation
+   - End-to-End RPA Solutions
+   - Robotics & Intelligent Workflows
+
+5. SOFTWARE DEVELOPMENT
+   - Mobile App Development (iOS & Android)
+   - Web Application Development
+   - E-commerce Solutions
+   - API Integration
+   - Progressive Web Apps
+
+6. MCP SERVER DEVELOPMENT
+   - Building MCP Servers for Enterprises
+   - Architecture Design
+   - Universal AI Connectivity
+   - Real-Time AI Interactions
+
+7. TECHNOLOGY CONSULTING
+   - Digital Strategy Planning
+   - Architecture Design
+   - Technology Audits
+   - Implementation Roadmaps
+   - Cloud Optimization
+
+INDUSTRIES SERVED:
+Finance, Healthcare, Retail, Technology
+
+VALUE PROPOSITION:
+A2R helps mid-size companies harness the power of data, AI, and automation
+to make smarter, faster decisions. We deliver tailored solutions from
+strategy to execution with measurable business impact.

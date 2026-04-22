@@ -1,0 +1,53 @@
+{
+  "total": 6,
+  "drafts": [
+    {
+      "company_name": "Affirm",
+      "buyer_name": "Rick Linger",
+      "buyer_email": "rick.linger@affirm.com",
+      "subject": "Streamlining loan processing at Affirm",
+      "body": "Hi Rick, I noticed Affirm's buy-now-pay-later model requires fast risk decisions. A2R's AI can automate credit scoring. Is this relevant to your team?",
+      "status": null
+    },
+    {
+      "company_name": "Chime",
+      "buyer_name": "Angie Ruan",
+      "buyer_email": null,
+      "subject": "Enhancing mobile banking services at Chime",
+      "body": "Hi Angie, Chime's mobile banking can be improved with efficient data solutions. A2R's custom software development can help. Is this on your roadmap?",
+      "status": null
+    },
+    {
+      "company_name": "Carta",
+      "buyer_name": "Jerry Talton",
+      "buyer_email": null,
+      "subject": "Integrating AI into Carta's equity management",
+      "body": "Hi Jerry, Carta's equity management platform can benefit from AI. A2R's AI development can enable predictive capabilities. Would this be useful for your team?",
+      "status": null
+    },
+    {
+      "company_name": "WePay",
+      "buyer_name": "Bill Clerico",
+      "buyer_email": "bill.clerico@wepay.com",
+      "subject": "Unifying customer data at WePay",
+      "body": "Hi Bill, WePay's customer data is fragmented. A2R's data platform engineering can build a unified CDP. Is this a challenge you're addressing?",
+      "status": null
+    },
+    {
+      "company_name": "BlueVine",
+      "buyer_name": "Angela Hauser",
+      "buyer_email": null,
+      "subject": "Automating back-office processes at BlueVine",
+      "body": "Hi Angela, BlueVine's back-office processes can be automated with AI. A2R's AI development can reduce errors. Is this something you're exploring?",
+      "status": null
+    },
+    {
+      "company_name": "Fundbox",
+      "buyer_name": "Amit Dadon",
+      "buyer_email": null,
+      "subject": "Streamlining risk assessment at Fundbox",
+      "body": "Hi Amit, Fundbox's risk assessment can be automated with AI. A2R's AI development can enable faster loan decisions. Is this a priority for your team?",
+      "status": null
+    }
+  ]
+}
